@@ -1,0 +1,7 @@
+Description des choix de conception :
+Pour la conception de cette page d’atterrissage, 
+j’ai choisi un design Luxueux et élégant basé sur une combinaison de couleurs sombres et dorées afin de créer une identité visuelle raffinée.
+J’ai utilisé Bootstrap pour faciliter la création d’une navigation responsive et assurer une bonne adaptation aux différentes tailles d’écran. 
+La section produits est organisée sous forme de cartes afin de présenter clairement les images, les noms, les descriptions, les prix et les boutons d’achat et j'ai aussi utilisé le systéme de grille css pour aligner les cartes produits comme
+je le souhaite .
+J’ai également ajouté des effets au survol des cartes et des images pour rendre la page plus dynamique et interactive. Enfin, des media queries ont été utilisées pour adapter l’affichage des produits sur tablette et mobile.
